@@ -4,15 +4,7 @@ Obi9 gives biotech investors and analysts sourced answers about public biotech a
 
 ## What it does
 
-This plugin connects Claude to the Obi9 MCP server and adds a skill that tells Claude when and how to use it. Ask about:
-
-- Upcoming catalysts: readouts, PDUFA dates, and data presentations
-- Clinical trials: design, status, endpoints, and changes over time
-- What a company said in its SEC filings, press releases, and investor decks
-- FDA approvals and drug labels
-- Medical conferences and live earnings calls
-
-Answers come from the Obi9 database and cite the source document.
+The plugin allows full users of the Obi9 platform to access the data via Claude.
 
 ## Requirements
 
