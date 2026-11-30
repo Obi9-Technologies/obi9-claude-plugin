@@ -11,5 +11,7 @@
   "homepage": "https://obi9tech.com",
   "repository": "https://github.com/Obi9-Technologies/obi9-claude-plugin",
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://obi9tech.com/privacy-policy",
   "keywords": ["biotech", "pharma", "clinical-trials", "catalysts", "fda", "sec-filings", "investing", "research"]
 }

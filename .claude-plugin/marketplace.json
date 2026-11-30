@@ -4,6 +4,7 @@
     "name": "Obi9 Technologies",
     "email": "info@obi9tech.com"
   },
+  "description": "Obi9 Technologies plugins for Claude.",
   "plugins": [
     {
       "name": "obi9",
