@@ -22,9 +22,8 @@ You need an Obi9 account. Request access at [obi9tech.com](https://obi9tech.com)
 
 2. Open the plugin's **Connectors** tab and connect **Obi9**. Sign in with your Obi9 account and select **Allow**.
 3. Ask a question, for example:
-   - "What are the upcoming catalysts for Vertex?"
+   - "Did anything material happen today to my stocks?"
    - "Summarize the phase 3 trials for tirzepatide."
-   - "What did Moderna say about its pipeline in its latest 10-Q?"
 
 ## Data and privacy
 
