@@ -20,7 +20,12 @@ You need an Obi9 account. Request access at [obi9tech.com](https://obi9tech.com)
 
 ## Use it
 
-1. Install the plugin in Claude.
+1. Install the plugin. On claude.ai, find **Obi9** under **Customize > Plugins**. In Claude Code:
+
+   ```
+   /plugin install obi9 --marketplace Obi9-Technologies/obi9-claude-plugin
+   ```
+
 2. Open the plugin's **Connectors** tab and connect **Obi9**. Sign in with your Obi9 account and select **Allow**.
 3. Ask a question, for example:
    - "What are the upcoming catalysts for Vertex?"

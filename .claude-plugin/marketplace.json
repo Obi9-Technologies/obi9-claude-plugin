@@ -1,0 +1,14 @@
+{
+  "name": "obi9",
+  "owner": {
+    "name": "Obi9 Technologies",
+    "email": "info@obi9tech.com"
+  },
+  "plugins": [
+    {
+      "name": "obi9",
+      "source": "./",
+      "description": "Sourced biotech research in Claude: catalysts, clinical trials, filings, FDA actions, and earnings calls, from your Obi9 account."
+    }
+  ]
+}
