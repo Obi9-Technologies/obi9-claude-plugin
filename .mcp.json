@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "obi9": {
+      "type": "http",
+      "url": "https://obi9tech.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "obi9",
+  "displayName": "Obi9",
+  "version": "1.0.0",
+  "description": "Sourced biotech research in Claude: upcoming catalysts, clinical trials, SEC filings and press releases, FDA actions, drug labels, and live earnings calls, from your Obi9 account.",
+  "author": {
+    "name": "Obi9 Technologies",
+    "email": "info@obi9tech.com",
+    "url": "https://obi9tech.com"
+  },
+  "homepage": "https://obi9tech.com",
+  "repository": "https://github.com/Obi9-Technologies/obi9-claude-plugin",
+  "license": "MIT",
+  "keywords": ["biotech", "pharma", "clinical-trials", "catalysts", "fda", "sec-filings", "investing", "research"]
+}
