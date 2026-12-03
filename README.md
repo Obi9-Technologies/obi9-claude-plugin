@@ -29,7 +29,7 @@ You need an Obi9 account. Request access at [obi9tech.com](https://obi9tech.com)
 
 The plugin contains only instructions and the connector address. It runs no code on your computer.
 
-When Claude uses Obi9, it sends your question details (such as company names, tickers, and search terms) to the Obi9 server at `https://obi9tech.com/mcp`, signed in as your Obi9 account. Obi9 returns research data. Some tools read or change your own Obi9 settings (watchlists, alerts, Slack settings), and Claude changes them only when you ask.
+When Claude uses Obi9, it sends your question details (such as company names, tickers, and search terms) to the Obi9 server at `https://obi9tech.com/mcp`, signed in as your Obi9 account. Obi9 returns research data. Some tools read or change your own Obi9 settings (watchlists, alerts, Slack settings). Tools that change your Obi9 settings are marked as writing data, so Claude can ask for your approval before using them.
 
 Sign-in uses OAuth. Claude never sees your Obi9 password. You can disconnect at any time in Claude, or in Obi9 under Settings, Connections.
 

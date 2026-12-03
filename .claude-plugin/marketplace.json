@@ -9,7 +9,7 @@
     {
       "name": "obi9",
       "source": "./",
-      "description": "Sourced biotech research in Claude: catalysts, clinical trials, filings, FDA actions, and call transcripts, from your Obi9 account."
+      "description": "The plugin allows full users of the Obi9 platform to access the data via Claude."
     }
   ]
 }
