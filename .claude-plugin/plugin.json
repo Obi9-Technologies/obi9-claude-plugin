@@ -1,7 +1,7 @@
 {
   "name": "obi9",
   "displayName": "Obi9",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "The plugin allows full users of the Obi9 platform to access the data via Claude.",
   "author": {
     "name": "Obi9 Technologies",

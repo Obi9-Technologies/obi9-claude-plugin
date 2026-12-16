@@ -25,6 +25,21 @@ You need an Obi9 account. Request access at [obi9tech.com](https://obi9tech.com)
    - "Did anything material happen today to my stocks?"
    - "Summarize the phase 3 trials for tirzepatide."
 
+## What the Obi9 tools can change, send, or delete
+
+Most Obi9 tools only read research data. These tools act on your own Obi9 account, and all of them are marked as writing data:
+
+- **Watchlists (`update_watchlist`):** create, rename, copy, and **delete** your watchlists, and add or remove companies. A deleted watchlist can be restored.
+- **Shortlist (`update_shortlist`):** star or unstar trials and drugs. This changes what your daily emails lead with, and an unstar cannot be undone from Claude.
+- **Metric alerts (`update_metric_alerts`):** create, update, and **delete** your price, market cap, and enterprise value alerts.
+- **Email alerts (`update_alert_settings`):** turn alert emails on or off, set how often digests are **sent**, and choose where alerts are delivered, including Slack.
+- **Slack (`update_slack_settings`):** choose the Slack channels where your Obi9 sessions and alerts are **posted**, and turn session sync on or off.
+- **Reset settings (`settings_reset_defaults`):** reset your Obi9 settings to the defaults. A snapshot is saved, so a reset can be undone.
+- **Live calls (`live_calls`):** set or cancel a watch on a live call, which **sends** you an email or a Slack message when a topic is mentioned.
+- **Support (`contact_support`):** **sends** a message to the Obi9 support team. It creates a support ticket, which emails Obi9 staff and you. This cannot be undone.
+
+These tools act only on your own account. No tool makes payments, moves money, places trades, publishes content, or changes who can access your account.
+
 ## Data and privacy
 
 The plugin contains only instructions and the connector address. It runs no code on your computer.
